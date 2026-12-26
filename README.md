@@ -12,6 +12,11 @@ with, the Vikunja project.
 
 <p align="center"><img src="docs/phones.jpg" width="100%" alt="TaskHaven on a phone: the overview, a project, the Kanban board and a task"></p>
 <p align="center"><img src="docs/desktop-kanban.png" width="94%" alt="The Kanban board"></p>
+<p align="right">
+  <a href="https://www.buymeacoffee.com/bornaradusin">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="140">
+  </a>
+</p>
 
 ## What it does
 
